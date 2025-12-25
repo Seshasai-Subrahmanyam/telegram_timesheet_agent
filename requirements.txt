@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-telegram-bot
+langchain
+langchain-community
+langchain-anthropic
+anthropic
+python-multipart
+httpx
+python-dotenv
+pydantic
